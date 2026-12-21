@@ -1,0 +1,2 @@
+Guarde aquí su grabación de voz con el nombre: mi-voz.mp3
+(Se puede cambiar el nombre en js/script.js, en VOICE_FILE.)
