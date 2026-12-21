@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una cartita para usted, mi Davi ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="fx" id="fx" aria-hidden="true"></div>
+
+<!-- PANTALLA DE INICIO -->
+<section class="screen" id="intro">
+  <h1>Una cartita para usted, mi Davi ❤️</h1>
+  <div class="env" id="env" aria-hidden="true">
+    <div class="env-back"></div>
+    <div class="env-note">💌</div>
+    <div class="env-front"></div>
+    <div class="env-flap"></div>
+    <div class="seal">❤️</div>
+  </div>
+  <p class="sub">Hay algunas cosas que mi corazón quisiera decirle...</p>
+  <button class="btn" id="open">Abrir mi cartita</button>
+</section>
+
+<!-- CARTA -->
+<main id="letter" hidden>
+  <article class="paper">
+    <span class="fl tl">🌸</span><span class="fl tr">🌷</span><span class="fl bl">🌷</span><span class="fl br">🌸</span>
+    <svg class="mini-bear" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="28" cy="28" r="14" fill="#e8b79a"/><circle cx="92" cy="28" r="14" fill="#e8b79a"/>
+      <circle cx="60" cy="62" r="40" fill="#efc2a6"/><ellipse cx="60" cy="74" rx="16" ry="12" fill="#fbe4d6"/>
+      <ellipse cx="60" cy="68" rx="5" ry="4" fill="#7a4a46"/>
+      <circle cx="45" cy="55" r="4" fill="#5b3a38"/><circle cx="75" cy="55" r="4" fill="#5b3a38"/>
+      <ellipse cx="38" cy="70" rx="6" ry="4" fill="#f6a4b8" opacity=".6"/><ellipse cx="82" cy="70" rx="6" ry="4" fill="#f6a4b8" opacity=".6"/>
+      <path class="beat" d="M60 118c-20-14-30-25-30-36 0-8 6-14 14-14 6 0 12 4 16 9 4-5 10-9 16-9 8 0 14 6 14 14 0 11-10 22-30 36z" fill="#f48fb1"/>
+    </svg>
+    <h2>Para la niña que hace más bonito mi mundo</h2>
+    <div class="text" id="text" aria-live="off"></div>
+    <button class="link" id="skip">Mostrar la carta completa</button>
+  </article>
+
+  <section class="final" id="final" hidden>
+    <svg class="big-heart" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 85C15 58 3 40 3 26 3 13 13 4 26 4c10 0 19 6 24 14C55 10 64 4 74 4c13 0 23 9 23 22 0 14-12 32-47 59z" fill="#f48fb1"/></svg>
+    <p class="final-msg">Si pudiera volver a elegir entre millones de caminos, volvería a elegir aquel que me permitió conocerla a usted. Porque entre tantas personas, mi corazón encontró en usted un lugar muy bonito donde quedarse. ❤️</p>
+    <div class="actions">
+      <button class="btn" id="voice">🎧 Escuche esto, mi niña</button>
+      <button class="btn ghost" id="again">Volver a leer</button>
+    </div>
+    <p class="voice-state" id="voiceState" role="status"></p>
+  </section>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
